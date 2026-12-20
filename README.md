@@ -2,7 +2,14 @@
   <img src="assets/banner.svg" alt="Awesome Employee Communication Feed - Curated SaaS Platforms and Open-Source Social Intranets" width="100%" />
 </p>
 
-# Awesome Employee Communication Feed
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discor" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Employee-Communication-Feed/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Employee-Communication-Feed?style=flat-square" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 📣 Awesome Employee Communication Feed
 
 **Curated List of SaaS Platforms & Open-Source GitHub Projects for Internal Social Feeds, Employee Engagement, and Self-Hosted Intranets**  
 *Last updated: December 2026*
@@ -13,22 +20,24 @@ Whether you are evaluating enterprise employee experience platforms (EXPs) with 
 
 ---
 
-## Table of Contents
-- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
-- [SaaS & Hosted Employee Communication Platforms](#saas--hosted-employee-communication-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS & Hosted Employee Communication Platforms](#️-saas--hosted-employee-communication-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
 ---
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The dedicated **employee communication software market** is valued at approximately **$1.22B–$1.3B** (2025–2026) and is projected to exceed **$3B** by the early 2030s (~10.7% CAGR), while the broader workplace collaboration software market sits at **$11.4B–$13.2B**. The sector exhibits a **dual structure**: general team messaging is **concentrated** among mega-suite giants (Microsoft, Salesforce/Slack, Zoom), whereas the specialized internal communications, intranet, and frontline engagement layer remains **moderately fragmented** across agile SaaS vendors and open-source alternatives.
 
 ---
 
-## SaaS & Hosted Employee Communication Platforms
+## ☁️ SaaS & Hosted Employee Communication Platforms
 
 Sorted descending by **Company Size (Revenue / Valuation)**.
 
@@ -46,7 +55,7 @@ Sorted descending by **Company Size (Revenue / Valuation)**.
 
 ---
 
-## Open-Source GitHub Projects
+## 🔓 Open-Source GitHub Projects
 
 Sorted descending by **GitHub Stars**. Click any star badge to view the repository's stargazers.
 
@@ -85,7 +94,7 @@ Sorted descending by **GitHub Stars**. Click any star badge to view the reposito
 
 ---
 
-## How to Contribute
+## 🤝 How to Contribute
 
 1. Fork the repository.
 2. Add or update entries in `README.md` (follow the existing table/list format).
@@ -96,7 +105,23 @@ Star the repo if you find it useful!
 
 ---
 
-## Disclaimer
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Employee-Communication-Feed&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Employee-Communication-Feed&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Employee Communication Feed**! 🙏 If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new tools
+- 📢 **Share** it with your team, HR leaders, or internal comms network
+- ☕ **Buy me a coffee / Sponsor** on the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
+---
+
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Pricing and valuation figures are based on publicly available data and industry estimates as of 2026; always verify current enterprise quotes directly with vendors.
