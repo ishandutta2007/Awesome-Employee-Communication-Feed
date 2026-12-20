@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discor" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Employee-Communication-Feed/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Employee-Communication-Feed?style=flat-square" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Employee-Communication-Feed/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Employee-Communication-Feed?style=flat-square" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -57,39 +57,39 @@ Sorted descending by **Company Size (Revenue / Valuation)**.
 
 ## 🔓 Open-Source GitHub Projects
 
-Sorted descending by **GitHub Stars**. Click any star badge to view the repository's stargazers.
+Sorted descending by **GitHub_Stars**. Click any Stars_Badge to view the repository's stargazers.
 
-- **[Discourse](https://github.com/discourse/discourse)** [![GitHub stars](https://img.shields.io/github/stars/discourse/discourse?style=social&color=white)](https://github.com/discourse/discourse/stargazers)  
+- **[Discourse](https://github.com/discourse/discourse)** [![GitHub_Stars](https://img.shields.io/github/stars/discourse/discourse?style=social&color=white)](https://github.com/discourse/discourse/stargazers)  
   **Modern open-source community and internal discussion platform.** Ruby on Rails and Ember.js. Supports threaded discussions, categories, trust levels, and real-time notifications—widely used for internal engineering and company-wide knowledge feeds.
 
-- **[Rocket.Chat](https://github.com/RocketChat/Rocket.Chat)** [![GitHub stars](https://img.shields.io/github/stars/RocketChat/Rocket.Chat?style=social&color=white)](https://github.com/RocketChat/Rocket.Chat/stargazers)  
+- **[Rocket.Chat](https://github.com/RocketChat/Rocket.Chat)** [![GitHub_Stars](https://img.shields.io/github/stars/RocketChat/Rocket.Chat?style=social&color=white)](https://github.com/RocketChat/Rocket.Chat/stargazers)  
   **Enterprise-grade open-source communications platform (MIT License).** TypeScript, Node.js, MongoDB, React. Features secure team messaging, channels, threads, and Matrix federation; deployed by Deutsche Bahn, US Navy, and Credit Suisse.
 
-- **[Outline](https://github.com/outline/outline)** [![GitHub stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
+- **[Outline](https://github.com/outline/outline)** [![GitHub_Stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
   **Fast, collaborative team knowledge base and internal publishing platform.** React, Node.js, PostgreSQL. Ideal for company-wide announcements, structured documentation, and asynchronous team updates.
 
-- **[Mattermost](https://github.com/mattermost/mattermost)** [![GitHub stars](https://img.shields.io/github/stars/mattermost/mattermost?style=social&color=white)](https://github.com/mattermost/mattermost/stargazers)  
+- **[Mattermost](https://github.com/mattermost/mattermost)** [![GitHub_Stars](https://img.shields.io/github/stars/mattermost/mattermost?style=social&color=white)](https://github.com/mattermost/mattermost/stargazers)  
   **Enterprise-grade open-source collaboration suite with secure team messaging and workflow automation.** Go, React, PostgreSQL/MySQL. Provides channels, threads, Playbooks, and Board views for high-security, self-hosted organizations.
 
-- **[Nextcloud](https://github.com/nextcloud/server)** [![GitHub stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers)  
+- **[Nextcloud](https://github.com/nextcloud/server)** [![GitHub_Stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers)  
   **Self-hosted productivity and collaboration platform.** PHP, JavaScript. Combines file sharing, Nextcloud Talk, activity feeds, and internal announcements in a sovereign private cloud.
 
-- **[Zulip](https://github.com/zulip/zulip)** [![GitHub stars](https://img.shields.io/github/stars/zulip/zulip?style=social&color=white)](https://github.com/zulip/zulip/stargazers)  
+- **[Zulip](https://github.com/zulip/zulip)** [![GitHub_Stars](https://img.shields.io/github/stars/zulip/zulip?style=social&color=white)](https://github.com/zulip/zulip/stargazers)  
   **Open-source real-time team chat with unique topic-based threading.** Python (Django), TypeScript, PostgreSQL, Redis. Every message belongs to a topic within a stream, combining real-time chat with asynchronous email-style organization.
 
-- **[OpenProject](https://github.com/opf/openproject)** [![GitHub stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers)  
+- **[OpenProject](https://github.com/opf/openproject)** [![GitHub_Stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers)  
   **Open-source enterprise project management and workplace collaboration.** Ruby on Rails, Angular, PostgreSQL. Includes activity streams, news feeds, agile boards, and Gantt charts.
 
-- **[Flarum](https://github.com/flarum/flarum)** [![GitHub stars](https://img.shields.io/github/stars/flarum/flarum?style=social&color=white)](https://github.com/flarum/flarum/stargazers)  
+- **[Flarum](https://github.com/flarum/flarum)** [![GitHub_Stars](https://img.shields.io/github/stars/flarum/flarum?style=social&color=white)](https://github.com/flarum/flarum/stargazers)  
   **Lightweight, extensible open-source forum and community feed software.** PHP, Mithril.js. Fast, mobile-friendly interface suitable for internal company communities and Q&A feeds.
 
-- **[HumHub](https://github.com/humhub/humhub)** [![GitHub stars](https://img.shields.io/github/stars/humhub/humhub?style=social&color=white)](https://github.com/humhub/humhub/stargazers)  
+- **[HumHub](https://github.com/humhub/humhub)** [![GitHub_Stars](https://img.shields.io/github/stars/humhub/humhub?style=social&color=white)](https://github.com/humhub/humhub/stargazers)  
   **Complete open-source social intranet kit for employee communication feeds.** PHP/Yii2 framework (AGPLv3 Community Edition). Provides spaces, social activity feeds, user profiles, and 70+ modules (Messenger, Wiki, Polls, LDAP).
 
-- **[XWiki Platform](https://github.com/xwiki/xwiki-platform)** [![GitHub stars](https://img.shields.io/github/stars/xwiki/xwiki-platform?style=social&color=white)](https://github.com/xwiki/xwiki-platform/stargazers)  
+- **[XWiki Platform](https://github.com/xwiki/xwiki-platform)** [![GitHub_Stars](https://img.shields.io/github/stars/xwiki/xwiki-platform?style=social&color=white)](https://github.com/xwiki/xwiki-platform/stargazers)  
   **Open-source enterprise wiki and intranet platform.** Java, Solr, Hibernate. Built for structured internal knowledge management, company portals, and fine-grained access control.
 
-- **[eXo Platform](https://github.com/exoplatform/platform)** [![GitHub stars](https://img.shields.io/github/stars/exoplatform/platform?style=social&color=white)](https://github.com/exoplatform/platform/stargazers)  
+- **[eXo Platform](https://github.com/exoplatform/platform)** [![GitHub_Stars](https://img.shields.io/github/stars/exoplatform/platform?style=social&color=white)](https://github.com/exoplatform/platform/stargazers)  
   **Open-source digital workplace with social feeds and gamification.** Features forum-style activity feeds, Matrix-powered chat, document management, kudos, and badges—focused on European data sovereignty.
 
 ---
@@ -98,7 +98,7 @@ Sorted descending by **GitHub Stars**. Click any star badge to view the reposito
 
 1. Fork the repository.
 2. Add or update entries in `README.md` (follow the existing table/list format).
-3. Include: name, link, concise description, pricing/free-tier details (for SaaS), or GitHub star badge (for open-source).
+3. Include: name, link, concise description, pricing/free-tier details (for SaaS), or GitHub Stars_Badge (for open-source).
 4. Submit a Pull Request with a short explanation.
 
 Star the repo if you find it useful!
