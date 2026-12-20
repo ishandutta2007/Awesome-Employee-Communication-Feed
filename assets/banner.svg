@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Employee Communication Feed Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="160" r="170" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;260;220" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="160;135;160" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="160" r="190" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;940;980" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="160;185;160" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Background Feed Cards (Right Side, behind text) -->
+  <g opacity="0.35">
+    <rect x="870" y="45" width="270" height="58" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1">
+      <animate attributeName="y" values="45;38;45" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="896" cy="74" r="12" fill="#38bdf8" opacity="0.8">
+      <animate attributeName="cy" values="74;67;74" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="920" y="62" width="140" height="8" rx="4" fill="#94a3b8">
+      <animate attributeName="y" values="62;55;62" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="920" y="78" width="190" height="6" rx="3" fill="#64748b">
+      <animate attributeName="y" values="78;71;78" dur="5s" repeatCount="indefinite"/>
+    </rect>
+
+    <rect x="900" y="128" width="270" height="58" rx="10" fill="#1e293b" stroke="#818cf8" stroke-width="1">
+      <animate attributeName="y" values="128;135;128" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="926" cy="157" r="12" fill="#818cf8" opacity="0.8">
+      <animate attributeName="cy" values="157;164;157" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="950" y="145" width="160" height="8" rx="4" fill="#94a3b8">
+      <animate attributeName="y" values="145;152;145" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="950" y="161" width="185" height="6" rx="3" fill="#64748b">
+      <animate attributeName="y" values="161;168;161" dur="6s" repeatCount="indefinite"/>
+    </rect>
+
+    <rect x="860" y="212" width="270" height="58" rx="10" fill="#1e293b" stroke="#c084fc" stroke-width="1">
+      <animate attributeName="y" values="212;205;212" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="886" cy="241" r="12" fill="#c084fc" opacity="0.8">
+      <animate attributeName="cy" values="241;234;241" dur="5.5s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="910" y="229" width="130" height="8" rx="4" fill="#94a3b8">
+      <animate attributeName="y" values="229;222;229" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="910" y="245" width="195" height="6" rx="3" fill="#64748b">
+      <animate attributeName="y" values="245;238;245" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Animated Accent Line -->
+  <rect x="64" y="88" width="90" height="4" rx="2" fill="url(#accentGrad)">
+    <animate attributeName="width" values="90;150;90" dur="4s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Foreground Title & Subtitle (Always on top, never obscured) -->
+  <g>
+    <text x="64" y="142" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Employee Communication Feed
+    </text>
+    <text x="64" y="182" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Social Intranets for Modern Workplaces
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(64, 214)">
+      <rect x="0" y="0" width="132" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
+      <text x="66" y="21" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#38bdf8">Social Feeds</text>
+
+      <rect x="146" y="0" width="174" height="32" rx="16" fill="#1e293b" stroke="#818cf8" stroke-width="1"/>
+      <text x="233" y="21" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#818cf8">Employee Engagement</text>
+
+      <rect x="334" y="0" width="186" height="32" rx="16" fill="#1e293b" stroke="#c084fc" stroke-width="1"/>
+      <text x="427" y="21" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#c084fc">Self-Hosted Intranets</text>
+    </g>
+  </g>
+</svg>
