@@ -1,6 +1,6 @@
 # Awesome-Employee-Communication-Feed
 
-# Top Employee Communication Feed Ecosystem
+## Top Employee Communication Feed Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Internal Social Feeds, Employee Engagement & Self-Hosted Intranet Platforms*  
