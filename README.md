@@ -98,7 +98,7 @@ Sorted descending by **GitHub_Stars**. Click any Stars_Badge to view the reposit
 
 1. Fork the repository.
 2. Add or update entries in `README.md` (follow the existing table/list format).
-3. Include: name, link, concise description, pricing/free-tier details (for SaaS), or GitHub Stars_Badge (for open-source).
+3. Include: name, link, concise description, pricing/free-tier details (for SaaS), or GitHub_Stars_Badge (for open-source).
 4. Submit a Pull Request with a short explanation.
 
 Star the repo if you find it useful!
